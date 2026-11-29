@@ -109,7 +109,7 @@ function Bv(){return(0,M.jsxs)(`section`,{id:`itinerary`,className:`relative mx-
       (0,M.jsxs)(`div`,{className:`glass-tile-interactive flex-1 p-5 sm:p-6 border border-gold/35`,children:[
         (0,M.jsxs)(`div`,{className:`flex flex-wrap items-baseline justify-between gap-2`,children:[
           (0,M.jsx)(`span`,{className:`gold-badge px-3.5 py-0.5 text-[0.68rem] font-semibold tracking-wider uppercase text-gold-bright`,children:e.time}),
-          (0,M.jsx)(`span`,{className:`font-script text-lg text-rose sm:text-xl font-medium`,children:e.subtitle})
+          (0,M.jsx)(`span`,{className:`font-display italic text-xl sm:text-2xl font-semibold tracking-wide text-gold-soft`,children:e.subtitle})
         ]}),
         (0,M.jsx)(`h3`,{className:`mt-2 font-display text-2xl sm:text-3xl font-semibold text-cream group-hover:text-gold-soft transition-colors`,children:e.title}),
         (0,M.jsx)(`p`,{className:`mt-2 text-xs sm:text-sm leading-relaxed text-cream/75`,children:e.description})
