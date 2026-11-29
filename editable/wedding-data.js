@@ -51,12 +51,12 @@ window.WEDDING_DATA = {
 
   venue: {
     name: "Hotel Partha International",
-    badge: "Hotel Partha International",
-    address: "",
-    fullAddress: "Hotel Partha International",
+    badge: "Hotel Partha International · Koppal",
+    address: "Opposite DC Office, Hospet Road, Koppal 583231",
+    fullAddress: "Hotel Partha International, Opposite DC Office, Hospet Road, Koppal 583231",
     notes: "We look forward to welcoming you at Hotel Partha International for the Walima (Reception) & Royal Dastarkhwan.",
     mapImage: "./editable/assets/map.jpg",
-    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Partha+International",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Partha+International%2C+Opposite+DC+Office%2C+Hospet+Road%2C+Koppal+583231",
   },
 
   itinerary: [
@@ -70,7 +70,7 @@ window.WEDDING_DATA = {
       time: "6 Dec 2026 · 08:00 PM",
       title: "Royal Dastarkhwan (Feast)",
       subtitle: "Walima Dinner",
-      description: "Celebratory Walima (Reception) dinner banquet on Sunday, 06 December 2026 at Hotel Partha International.",
+      description: "Celebratory Walima (Reception) dinner banquet on Sunday, 06 December 2026 at Hotel Partha International, Opposite DC Office, Hospet Road, Koppal 583231.",
     },
   ],
 
