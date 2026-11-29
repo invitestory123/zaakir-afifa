@@ -100,5 +100,6 @@ window.WEDDING_DATA = {
     introVideo: "./editable/assets/gilded/intro.mp4",
     coupleVideo: "./editable/assets/gilded/couple.mp4",
     divider: "./editable/assets/gilded/divider.png",
+    bgm: "./editable/assets/bgm.mp3",
   },
 };
