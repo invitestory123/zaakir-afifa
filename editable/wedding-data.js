@@ -26,18 +26,18 @@ window.WEDDING_DATA = {
   },
 
   wedding: {
-    dateISO: "2026-12-04T10:30:00+05:30",
-    shortDate: "04 . 12 . 2026",
-    eyebrow: "Bismillah · Nikah Invitation",
-    dateBadge: "Friday · 4 December 2026",
-    dateFormatted: "Friday, 4 December 2026",
-    timeFormatted: "Nikah: 10:30 AM (4 Dec) · Royal Dastarkhwan: 8:00 PM onwards (6 Dec)",
-    eventTitle: "Nikah Ceremony & Royal Dastarkhwan",
+    dateISO: "2026-12-06T20:00:00+05:30",
+    shortDate: "06 . 12 . 2026",
+    eyebrow: "Bismillah · Walima (Reception) Invitation",
+    dateBadge: "Sunday · 06 December 2026",
+    dateFormatted: "Sunday, 06 December 2026",
+    timeFormatted: "08:00 PM",
+    eventTitle: "Walima (Reception) & Royal Dastarkhwan",
     inviteLine: "Together with their families, request the honour of your presence",
     hostLine: "Together with their families",
-    itinerarySubtitle: "We request your gracious presence as our celebrations unfold on 4th & 6th December 2026.",
-    countdownEyebrow: "Counting Every Sacred Moment",
-    countdownTitle: "Until We Say Qubool",
+    itinerarySubtitle: "We request your gracious presence as our celebration unfolds on Sunday, 06 December 2026.",
+    countdownEyebrow: "Counting Every Blessed Moment",
+    countdownTitle: "Until the Walima Celebration",
   },
 
   religious: {
@@ -54,23 +54,25 @@ window.WEDDING_DATA = {
     badge: "Hotel Partha International",
     address: "",
     fullAddress: "Hotel Partha International",
-    notes: "We look forward to welcoming you at Hotel Partha International for the Nikah Ceremony and Royal Dastarkhwan.",
+    notes: "We look forward to welcoming you at Hotel Partha International for the Walima (Reception) & Royal Dastarkhwan.",
     mapImage: "./editable/assets/map.jpg",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel+Partha+International",
   },
 
+  secondaryVenue: {
+    label: "Venue Details",
+    name: "King's Palace Function Hall",
+    address: "Behind Masjid-E Faisal, Kuvempu Nagar, Ballari",
+    fullAddress: "King's Palace Function Hall, Behind Masjid-E Faisal, Kuvempu Nagar, Ballari",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=King%27s+Palace+Function+Hall+Behind+Masjid-E+Faisal+Kuvempu+Nagar+Ballari",
+  },
+
   itinerary: [
     {
-      time: "4 Dec 2026 · 10:30 AM",
-      title: "The Nikah Ceremony",
-      subtitle: "Ijab-e-Qubool",
-      description: "Solemnisation of marriage according to Sunnah at 10:30 AM on Friday, 4 December 2026 at Hotel Partha International.",
-    },
-    {
-      time: "6 Dec 2026 · 08:00 PM onwards",
-      title: "Royal Dastarkhwan",
-      subtitle: "Dinner Banquet",
-      description: "Celebratory dinner banquet on Sunday, 6th December 2026 from 8:00 PM onwards at Hotel Partha International.",
+      time: "08:00 PM",
+      title: "Royal Dastarkhwan (Feast)",
+      subtitle: "Walima Dinner",
+      description: "Celebratory Walima (Reception) dinner banquet on Sunday, 06 December 2026 at Hotel Partha International.",
     },
   ],
 
